@@ -1,0 +1,5 @@
+# 전국 겨울 온천 가이드 (GitHub Pages)
+User-agent: *
+Allow: /
+
+Sitemap: https://dmhyun73.github.io/winter-hot-spring-guide/sitemap.xml
