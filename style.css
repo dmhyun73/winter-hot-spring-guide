@@ -474,6 +474,23 @@ details.qa .a p:last-child { margin-bottom: 0; }
 .sources li { margin-bottom: 6px; }
 .sources li:last-child { margin-bottom: 0; }
 
+
+/* AI 친화형 보강 (2026-12-29): 핵심 요약 라벨 · FAQ 섹션 */
+.answer .answer-label {
+  display: inline-block;
+  margin: 0 0 8px;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: var(--warm);
+  color: #fff;
+  font-size: .74rem;
+  font-weight: 800;
+  letter-spacing: .03em;
+  line-height: 1.6;
+}
+.faq > p.small { margin: 0 0 12px; }
+.faq > details.qa:last-child { margin-bottom: 0; }
+
 @media (max-width: 520px) {
   body { font-size: 15.5px; }
   .card { padding: 16px; }

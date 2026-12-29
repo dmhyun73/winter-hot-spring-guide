@@ -89,3 +89,14 @@
 - `winter-foot-care.html` 상단에 경제적 이해관계 문구를 고정 노출하고, 하단 제품 4종(가이아 슬리퍼·닉스 실내화·차이 레그릴렉서·아리솔 인솔)과 `https://smartstore.naver.com/wellnesslo` 링크를 배치했습니다.
 - 모든 온천 페이지 하단에는 허브(`index.html`) 복귀 링크와 발 관리 가이드 가벼운 링크가 있습니다.
 - 가격·운영시간은 시즌·현장 사정에 따라 바뀌므로, 페이지 수정 시 기준일(`2026-12-24`)과 출처 목록을 함께 갱신하세요.
+
+## 7. AI 친화형 업그레이드 (2026-12-29)
+
+- 14개 HTML 전 페이지에 `<meta name="robots" content="index, follow">`와 JSON-LD(`application/ld+json`) 구조화 데이터를 추가했습니다.
+  - 온천 상세 12개: `WebSite` + `WebPage` + `FAQPage` (화면의 ‘자주 묻는 질문 (실전 Q&A)’ 4문항과 동일 텍스트)
+  - `index.html`: `WebSite` + `CollectionPage`(ItemList 12곳) + `FAQPage`(신규 FAQ 4문항)
+  - `winter-foot-care.html`: `WebPage` + `Article` + `FAQPage`
+- 모든 페이지 핵심 요약 박스에 `핵심 요약` 라벨을 붙였고, `index.html`에는 직답형 요약 박스와 ‘05 자주 묻는 질문 (FAQ)’ 섹션을 신설했습니다(기존 ‘05 일정 조합 추천’은 ‘06’으로 이동).
+- `winter-foot-care.html`의 웰니스로 스마트스토어 링크 3개에 `rel="sponsored nofollow noopener"`를 적용했습니다(경제적 이해관계 문구 유지).
+- `sitemap.xml`의 `lastmod`를 `2026-12-29`로 갱신했습니다. 원본 데이터 기준일은 `2026-12-24` 그대로 두고, 푸터에 ‘원본 데이터 기준일 2026-12-24 · AI 검색용 구조화 데이터(JSON-LD) 점검일 2026-12-29’를 함께 표기합니다.
+- 검증 스크립트: `work/hot-spring-ai-upgrade-2026-12-29/validate.py` (JSON-LD 파싱·FAQ 일치·rel·내부 링크·금지어 검사 전 항목 통과).
