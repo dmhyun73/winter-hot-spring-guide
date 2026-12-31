@@ -98,6 +98,22 @@ a:hover { color: var(--brand-dark); }
 }
 .site-nav a:hover, .site-nav a:focus-visible { background: rgba(255, 255, 255, .14); color: #fff; }
 
+/* 한눈에 요약 카드 이미지(og:image 겸용) */
+.page-card {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  margin: 18px 0 0;
+  border-radius: var(--radius);
+  border: 1px solid var(--line);
+  background: var(--surface);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, .18);
+}
+@media (min-width: 900px) {
+  .hero .page-card { max-width: 900px; }
+}
+
 /* 본문 컨테이너 */
 .wrap {
   max-width: var(--max);
