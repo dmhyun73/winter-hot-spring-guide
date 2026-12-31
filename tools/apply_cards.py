@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""한눈에 요약 카드(img/card-*.png)를 12개 온천 페이지 + index.html에 반영한다.
+"""한눈에 요약 카드(img/card-*.png)를 상세 12곳 + winter-foot-care.html + index.html에 반영한다.
 
 바꾸는 것(페이지마다):
   1) <head>의 og:url 다음에 og:image / og:image:type / og:image:width / og:image:height /
@@ -64,7 +64,7 @@ def patch_hero_img(s: str, slug: str, alt: str) -> str:
 def patch_ld_article(s: str, slug: str) -> str:
     if f'"image": [\n        "{img_url(slug)}"' in s:
         return s
-    m = re.search(r'\n(\s*)"articleSection": "겨울 온천",\n', s)
+    m = re.search(r'\n(\s*)"articleSection": "[^"]+",\n', s)
     if not m:
         raise SystemExit("articleSection anchor not found")
     ind = m.group(1)
