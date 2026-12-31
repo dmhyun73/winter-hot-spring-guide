@@ -595,6 +595,37 @@ details.qa .a p:last-child { margin-bottom: 0; }
   vertical-align: 1px;
 }
 
+/* 공공누리 제1유형 사진 (2026-12-31): 상세 페이지 본문 사진 */
+figure.photo {
+  margin: 22px auto;
+  max-width: 860px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+figure.photo img { display: block; width: 100%; height: auto; }
+figure.photo.portrait { max-width: 440px; }
+figure.photo figcaption {
+  padding: 10px 14px 12px;
+  border-top: 1px solid var(--line);
+  background: #f8fbfc;
+  font-size: .8rem;
+  line-height: 1.65;
+  color: var(--muted);
+}
+figure.photo .photo-cap {
+  display: block;
+  margin: 0 0 2px;
+  font-size: .86rem;
+  font-weight: 700;
+  color: #2c3f4c;
+}
+figure.photo .photo-credit { display: block; }
+figure.photo .photo-credit a { color: var(--brand); }
+figure.photo .photo-credit a:hover { color: var(--brand-dark); }
+
 @media (max-width: 520px) {
   body { font-size: 15.5px; }
   .card { padding: 16px; }
