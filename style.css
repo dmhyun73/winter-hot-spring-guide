@@ -553,6 +553,32 @@ details.qa .a p:last-child { margin-bottom: 0; }
   vertical-align: 1px;
 }
 
+/* AEO 보강 (2026-12-31): 비교표 아래 핵심 결론 한 문장 */
+.table-conclusion {
+  margin: 10px 0 0;
+  padding: 10px 14px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--brand-dark);
+  border-radius: 10px;
+  font-size: .9rem;
+  line-height: 1.7;
+  font-weight: 600;
+  color: #22333d;
+}
+.table-conclusion .tc-label {
+  display: inline-block;
+  margin: 0 8px 0 0;
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: var(--brand-dark);
+  color: #fff;
+  font-size: .72rem;
+  font-weight: 800;
+  letter-spacing: .02em;
+  vertical-align: 1px;
+}
+
 @media (max-width: 520px) {
   body { font-size: 15.5px; }
   .card { padding: 16px; }
