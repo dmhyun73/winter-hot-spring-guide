@@ -518,6 +518,17 @@ details.qa .a p:last-child { margin-bottom: 0; }
   color: var(--muted);
 }
 
+/* 근처 숙소 제휴 링크 박스 (2026-12-31): 준비물 박스와 구분되는 1줄 박스 */
+.affiliate-note-box.stay {
+  margin: 22px 0 10px;
+  background: #f2f8f9;
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--brand-dark);
+}
+.affiliate-note-box.stay .affiliate-note-line a { color: var(--brand-dark); }
+.affiliate-note-box.stay .affiliate-note-line a:hover,
+.affiliate-note-box.stay .affiliate-note-line a:focus-visible { color: #8c3b0c; }
+
 /* GEO 보강 (2026-12-31): 인용 가능한 숫자 문장 1줄 */
 .cite-sentence {
   margin: 14px 0 0;
