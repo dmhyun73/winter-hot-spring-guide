@@ -518,6 +518,30 @@ details.qa .a p:last-child { margin-bottom: 0; }
   color: var(--muted);
 }
 
+/* GEO 보강 (2026-12-31): 인용 가능한 숫자 문장 1줄 */
+.cite-sentence {
+  margin: 14px 0 0;
+  padding: 10px 14px;
+  background: #fff;
+  border: 1px dashed var(--line);
+  border-radius: 10px;
+  font-size: .9rem;
+  line-height: 1.7;
+  color: #33454f;
+}
+.cite-sentence .cite-label {
+  display: inline-block;
+  margin: 0 8px 0 0;
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: var(--brand-soft);
+  color: var(--brand-dark);
+  font-size: .72rem;
+  font-weight: 800;
+  letter-spacing: .02em;
+  vertical-align: 1px;
+}
+
 @media (max-width: 520px) {
   body { font-size: 15.5px; }
   .card { padding: 16px; }
